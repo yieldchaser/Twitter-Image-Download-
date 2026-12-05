@@ -1050,6 +1050,18 @@
       "faces": 2,
       "persons": 0,
       "reason": "faces=2"
+    },
+    "2026-12-04_blexicanasfff_2128785887408591065_1.jpg": {
+      "keep": true,
+      "faces": 2,
+      "persons": 0,
+      "reason": "faces=2"
+    },
+    "2026-12-04_blexicanasfff_2128896582426697808_1.jpg": {
+      "keep": true,
+      "faces": 1,
+      "persons": 0,
+      "reason": "faces=1"
     }
   }
 }
