@@ -1062,6 +1062,12 @@
       "faces": 1,
       "persons": 0,
       "reason": "faces=1"
+    },
+    "2026-12-05_blexicanasfff_2129112146068099478_1.jpg": {
+      "keep": true,
+      "faces": 1,
+      "persons": 0,
+      "reason": "faces=1"
     }
   }
 }
