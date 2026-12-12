@@ -1,11 +1,11 @@
 {
   "username": "cashsarmax",
-  "generated_at": "2026-12-11T10:14:31.464626+00:00",
+  "generated_at": "2026-12-12T10:31:50.277671+00:00",
   "mode": "regular",
   "status": "ok",
   "reason": "media extraction completed",
-  "downloaded": 0,
-  "committed_files": 0,
+  "downloaded": 1,
+  "committed_files": 40,
   "returncode": 0,
   "detail": {
     "username": "cashsarmax",
@@ -13,6 +13,6 @@
     "returncode": 0,
     "status": "ok",
     "reason": "media extraction completed",
-    "downloaded": 0
+    "downloaded": 1
   }
 }
