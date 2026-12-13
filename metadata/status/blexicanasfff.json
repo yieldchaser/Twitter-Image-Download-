@@ -1,11 +1,11 @@
 {
   "username": "blexicanasfff",
-  "generated_at": "2026-12-12T10:35:24.105791+00:00",
+  "generated_at": "2026-12-13T08:39:19.618872+00:00",
   "mode": "regular",
   "status": "ok",
   "reason": "media extraction completed",
-  "downloaded": 13,
-  "committed_files": 63,
+  "downloaded": 0,
+  "committed_files": 0,
   "returncode": 0,
   "detail": {
     "username": "blexicanasfff",
@@ -13,6 +13,6 @@
     "returncode": 0,
     "status": "ok",
     "reason": "media extraction completed",
-    "downloaded": 13
+    "downloaded": 0
   }
 }
