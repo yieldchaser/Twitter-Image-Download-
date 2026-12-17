@@ -1,11 +1,11 @@
 {
   "username": "ed_fin",
-  "generated_at": "2026-12-16T09:14:26.816253+00:00",
+  "generated_at": "2026-12-17T01:27:45.180667+00:00",
   "mode": "regular",
   "status": "ok",
   "reason": "media extraction completed",
-  "downloaded": 0,
-  "committed_files": 0,
+  "downloaded": 1,
+  "committed_files": 53,
   "returncode": 0,
   "detail": {
     "username": "ed_fin",
@@ -13,6 +13,6 @@
     "returncode": 0,
     "status": "ok",
     "reason": "media extraction completed",
-    "downloaded": 0
+    "downloaded": 1
   }
 }
