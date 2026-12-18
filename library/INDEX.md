@@ -1,8 +1,8 @@
 # Library index
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 
-Total images: 6893 in 672 series across 8 type folders.
+Total images: 6897 in 672 series across 8 type folders.
 
 Per-type totals:
 
@@ -14,7 +14,7 @@ Per-type totals:
 - other: 520 files in 32 series
 - photos: 561 files in 23 series
 - tables: 1304 files in 133 series
-- _inbox: 381 files in 6 series
+- _inbox: 385 files in 6 series
 
 ## charts (1792 files, 274 series)
 
@@ -722,13 +722,13 @@ Per-type totals:
 | xclusiv-newbuilding-demolition-prices | 1 | 2022-05-31..2022-05-31 | ed_fin | Wet newbuilding and demolition price table |
 | zvezda-shipbuilding-orderbook | 1 | 2024-02-23..2024-02-23 | ed_fin | Zvezda Shipbuilding orderbook list |
 
-## _inbox arrivals (381 files, 6 series)
+## _inbox arrivals (385 files, 6 series)
 
 | series | files | date range | accounts | example |
 | --- | --- | --- | --- | --- |
 | blexicanasfff | 174 | 2024-06-18..2026-11-05 | blexicanasfff | unclassified blexicanasfff 2025-07-08 |
-| MarhelmData | 90 | 2026-09-15..2026-12-17 | MarhelmData | unclassified MarhelmData 2026-10-18 |
-| ed_fin | 89 | 2026-09-14..2026-12-16 | ed_fin | unclassified ed_fin 2026-10-23 |
+| ed_fin | 92 | 2026-09-14..2026-12-18 | ed_fin | unclassified ed_fin 2026-10-23 |
+| MarhelmData | 91 | 2026-09-15..2026-12-18 | MarhelmData | unclassified MarhelmData 2026-10-18 |
 | cashsarmax | 24 | 2026-09-21..2026-12-11 | cashsarmax | unclassified cashsarmax 2026-10-18 |
 | ole_sanne | 3 | 2026-09-16..2026-10-20 | ole_sanne | unclassified ole_sanne 2026-09-16 |
 | HBGrimes | 1 | 2026-09-17..2026-09-17 | HBGrimes | unclassified HBGrimes 2026-09-17 |
