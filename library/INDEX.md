@@ -1,8 +1,8 @@
 # Library index
 
-Generated: 2026-12-20
+Generated: 2026-12-22
 
-Total images: 6904 in 672 series across 8 type folders.
+Total images: 6905 in 672 series across 8 type folders.
 
 Per-type totals:
 
@@ -13,7 +13,7 @@ Per-type totals:
 - news: 453 files in 49 series
 - other: 520 files in 32 series
 - photos: 561 files in 23 series
-- tables: 1304 files in 133 series
+- tables: 1305 files in 133 series
 - _inbox: 392 files in 6 series
 
 ## charts (1792 files, 274 series)
@@ -584,11 +584,11 @@ Per-type totals:
 | shipyard-brochure-photo | 1 | 2024-12-12..2024-12-12 | cashsarmax | China Merchants Industry brochures |
 | weather-damage-photos | 1 | 2025-02-14..2025-02-14 | ed_fin | Cyclone damage at Port Hedland |
 
-## tables (1304 files, 133 series)
+## tables (1305 files, 133 series)
 
 | series | files | date range | accounts | example |
 | --- | --- | --- | --- | --- |
-| infinity-rate-stipulations | 330 | 2023-01-16..2026-10-05 | ed_fin | Infinity shipbrokers clean tanker rate stipulations |
+| infinity-rate-stipulations | 331 | 2023-01-16..2026-12-21 | ed_fin | Infinity shipbrokers clean tanker rate stipulations |
 | freight-futures-quotes | 178 | 2021-09-06..2026-09-24 | HBGrimes,cashsarmax,ed_fin,ole_sanne | Cape FFA curve screen |
 | stock-quotes-screens | 148 | 2021-05-13..2026-10-05 | MarhelmData,cashsarmax,ed_fin,ole_sanne | Shipping stocks watchlist quotes |
 | secondhand-prices | 132 | 2021-10-10..2026-11-15 | HBGrimes,MarhelmData,cashsarmax,ed_fin | Tanker secondhand prices |
