@@ -1,8 +1,8 @@
 # Library index
 
-Generated: 2026-12-23
+Generated: 2026-12-24
 
-Total images: 6917 in 672 series across 8 type folders.
+Total images: 6921 in 672 series across 8 type folders.
 
 Per-type totals:
 
@@ -13,8 +13,8 @@ Per-type totals:
 - news: 453 files in 49 series
 - other: 520 files in 32 series
 - photos: 561 files in 23 series
-- tables: 1306 files in 133 series
-- _inbox: 403 files in 6 series
+- tables: 1307 files in 133 series
+- _inbox: 406 files in 6 series
 
 ## charts (1792 files, 274 series)
 
@@ -584,11 +584,11 @@ Per-type totals:
 | shipyard-brochure-photo | 1 | 2024-12-12..2024-12-12 | cashsarmax | China Merchants Industry brochures |
 | weather-damage-photos | 1 | 2025-02-14..2025-02-14 | ed_fin | Cyclone damage at Port Hedland |
 
-## tables (1306 files, 133 series)
+## tables (1307 files, 133 series)
 
 | series | files | date range | accounts | example |
 | --- | --- | --- | --- | --- |
-| infinity-rate-stipulations | 332 | 2023-01-16..2026-12-22 | ed_fin | Infinity shipbrokers clean tanker rate stipulations |
+| infinity-rate-stipulations | 333 | 2023-01-16..2026-12-23 | ed_fin | Infinity shipbrokers clean tanker rate stipulations |
 | freight-futures-quotes | 178 | 2021-09-06..2026-09-24 | HBGrimes,cashsarmax,ed_fin,ole_sanne | Cape FFA curve screen |
 | stock-quotes-screens | 148 | 2021-05-13..2026-10-05 | MarhelmData,cashsarmax,ed_fin,ole_sanne | Shipping stocks watchlist quotes |
 | secondhand-prices | 132 | 2021-10-10..2026-11-15 | HBGrimes,MarhelmData,cashsarmax,ed_fin | Tanker secondhand prices |
@@ -722,12 +722,12 @@ Per-type totals:
 | xclusiv-newbuilding-demolition-prices | 1 | 2022-05-31..2022-05-31 | ed_fin | Wet newbuilding and demolition price table |
 | zvezda-shipbuilding-orderbook | 1 | 2024-02-23..2024-02-23 | ed_fin | Zvezda Shipbuilding orderbook list |
 
-## _inbox arrivals (403 files, 6 series)
+## _inbox arrivals (406 files, 6 series)
 
 | series | files | date range | accounts | example |
 | --- | --- | --- | --- | --- |
 | blexicanasfff | 174 | 2024-06-18..2026-11-05 | blexicanasfff | unclassified blexicanasfff 2025-07-08 |
-| MarhelmData | 109 | 2026-09-15..2026-12-22 | MarhelmData | unclassified MarhelmData 2026-12-22 |
+| MarhelmData | 112 | 2026-09-15..2026-12-23 | MarhelmData | unclassified MarhelmData 2026-12-22 |
 | ed_fin | 92 | 2026-09-14..2026-12-18 | ed_fin | unclassified ed_fin 2026-10-23 |
 | cashsarmax | 24 | 2026-09-21..2026-12-11 | cashsarmax | unclassified cashsarmax 2026-10-18 |
 | ole_sanne | 3 | 2026-09-16..2026-10-20 | ole_sanne | unclassified ole_sanne 2026-09-16 |
