@@ -1,11 +1,11 @@
 {
   "username": "MarhelmData",
-  "generated_at": "2026-12-26T23:41:12.469915+00:00",
+  "generated_at": "2026-12-27T23:50:51.344746+00:00",
   "mode": "regular",
   "status": "ok",
   "reason": "media extraction completed",
-  "downloaded": 16,
-  "committed_files": 76,
+  "downloaded": 19,
+  "committed_files": 82,
   "returncode": 0,
   "detail": {
     "username": "MarhelmData",
@@ -13,6 +13,6 @@
     "returncode": 0,
     "status": "ok",
     "reason": "media extraction completed",
-    "downloaded": 16
+    "downloaded": 19
   }
 }
